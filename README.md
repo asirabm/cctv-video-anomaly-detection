@@ -1,4 +1,4 @@
-# CCTV Video Anomaly Detection Using ResNet50 and LSTM
+# CCTV Video Anomaly Detection Using CNN and LSTM
 
 ## 1. Project Overview
 
